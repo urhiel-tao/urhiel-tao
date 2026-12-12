@@ -1,4 +1,4 @@
-# Hola, soy Héctor Uriel Taño Fernández
+# Hola, soy Hector Uriel Taño Fernandez
 
 **Analista de Sistemas | Desarrollador Backend & Full Stack**  
 Buenos Aires, Argentina
