@@ -27,7 +27,7 @@ Trabajé en equipo en el desarrollo de un Sistema de Gestión Académica institu
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
 | [Sistema de Gestión Académica (SGA)](https://github.com/urhiel-tao/web_institucional) | Plataforma web institucional para gestión de alumnos, docentes, carreras, asistencia y Libro Matriz en Excel. | Python, Django, PostgreSQL, Docker |
-| [Hospital San Lucas](https://github.com/urhiel-tao/web-de-hospital) | Portal institucional y sistema de gestión hospitalaria con 3 roles, calendario e historias clínicas cifradas. | Next.js, React, TypeScript, PostgreSQL, Prisma |
+| [Web para Administración Hospitalaria](https://github.com/urhiel-tao/web-de-hospital) | Portal institucional y sistema de gestión hospitalaria con 3 roles, calendario e historias clínicas cifradas. | Next.js, React, TypeScript, PostgreSQL, Prisma |
 | [DocDesk (RAG)](https://github.com/urhiel-tao/rag-doc-assistant) | Asistente documental para consultar PDFs mediante búsqueda semántica con arquitectura RAG. | Python, FastAPI, ChromaDB, PyPDF |
 | [AUTOMATRIX](https://github.com/urhiel-tao/automatrix) | Sistema web de gestión operativa y mesa de ayuda con estructuras de datos propias (AVL, colas, pilas) y SQLite. | Python, SQLite, API REST, JS |
 | [CarteraPro](https://github.com/urhiel-tao/Cartera-de-Clientes) | Aplicación web para prospección, diagnóstico y seguimiento de clientes con mapas interactivos. | Next.js, TypeScript, Tailwind CSS, Leaflet |
